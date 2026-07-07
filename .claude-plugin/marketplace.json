@@ -1,0 +1,13 @@
+{
+  "name": "marketing-creative-skills",
+  "owner": { "name": "Cristian Babalau" },
+  "plugins": [
+    {
+      "name": "marketing-creative-skills",
+      "source": ".",
+      "description": "Brand brief to hooks to campaign concepts to Higgsfield prompts: four composable marketing-creative skills.",
+      "license": "MIT",
+      "keywords": ["marketing", "ecommerce", "ad-creatives", "higgsfield", "copywriting"]
+    }
+  ]
+}

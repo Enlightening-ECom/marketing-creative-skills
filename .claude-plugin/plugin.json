@@ -1,0 +1,10 @@
+{
+  "name": "marketing-creative-skills",
+  "description": "Four composable Claude skills that turn a plain store description into a brand brief, sales hooks, ad-campaign concepts, and ready-to-run Higgsfield image/video prompts.",
+  "version": "1.0.0",
+  "author": { "name": "Cristian Babalau" },
+  "homepage": "https://github.com/CristianBabalauCSUM/marketing-creative-skills",
+  "repository": "https://github.com/CristianBabalauCSUM/marketing-creative-skills",
+  "license": "MIT",
+  "skills": "./skills"
+}
