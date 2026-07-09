@@ -28,26 +28,9 @@ The `BRAND_BRIEF.md` produced by the first skill is the grounding file the other
 
 ## Installation
 
-### Method A - Claude Code plugin marketplace
+Works with any Claude that supports skills. Clone this repository and copy the skills into your skills directory:
 
 ```
-/plugin marketplace add CristianBabalauCSUM/marketing-creative-skills
-/plugin install marketing-creative-skills@marketing-creative-skills
-```
-
-Then invoke a skill by name:
-
-```
-/marketing-creative-skills:business-brief
-/marketing-creative-skills:hook-generator
-/marketing-creative-skills:campaign-concept
-/marketing-creative-skills:higgsfield-prompt-combiner
-```
-
-### Method B - manual (any Claude with skills support)
-
-```
-git clone https://github.com/CristianBabalauCSUM/marketing-creative-skills
 cp -r marketing-creative-skills/skills/* ~/.claude/skills/
 ```
 
